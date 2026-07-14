@@ -208,19 +208,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\miky1\\.nuget\\packages\\": {}
+    "C:\\Users\\yn565\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\miky1\\RiderProjects\\monogame final\\monogame final\\monogame final.csproj",
+      "projectUniqueName": "C:\\github\\GitHub\\monogame-final\\monogame final.csproj",
       "projectName": "monogame final",
-      "projectPath": "C:\\Users\\miky1\\RiderProjects\\monogame final\\monogame final\\monogame final.csproj",
-      "packagesPath": "C:\\Users\\miky1\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\miky1\\RiderProjects\\monogame final\\monogame final\\obj\\",
+      "projectPath": "C:\\github\\GitHub\\monogame-final\\monogame final.csproj",
+      "packagesPath": "C:\\Users\\yn565\\.nuget\\packages\\",
+      "outputPath": "C:\\github\\GitHub\\monogame-final\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\miky1\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\yn565\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
