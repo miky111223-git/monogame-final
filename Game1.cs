@@ -8,7 +8,6 @@ public class Game1 : Game
 {
     private GraphicsDeviceManager _graphics;
     private SpriteBatch _spriteBatch;
-    private float testifyouseethis;
 
     public Game1()
     {
